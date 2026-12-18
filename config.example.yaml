@@ -1,0 +1,10 @@
+# example values only, never commit real identifiers or credentials,
+# and that config.yaml and events.json are gitignored.
+
+# Fraction of blocked inline actions that triggers a binding‑fix recommendation.
+rate_threshold: 0.10
+
+# Number of blocked actions on the same task that triggers the same recommendation.
+same_task_threshold: 2
+
+# End of example configuration. Adjust values as needed for your environment.
